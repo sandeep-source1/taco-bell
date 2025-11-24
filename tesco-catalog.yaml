@@ -1,9 +1,3 @@
-Name of the file is tesco-catalog.yaml which contains structured information
- 
-Example content of the file:
-
-
-
 name: Sandeep
 brief_description: Test Application for SAST by Veracode
 full_description: Test Application for SAST by Veracode
